@@ -1,0 +1,37 @@
+{
+  "panel_title": "VPS Monitor",
+  "port": 3001,
+  "backup_target": "Google Drive / VPS-Backups",
+  "public_ip": "Auto",
+  "private_ip": "Auto",
+  "dns_label": "systemd-resolved",
+  "services": [
+    {
+      "id": "web_api",
+      "name": "API Gateway",
+      "type": "FastAPI / Python",
+      "process": "uvicorn",
+      "service_name": "api-gateway",
+      "port": 8000,
+      "url": "http://127.0.0.1:8000/"
+    },
+    {
+      "id": "worker_bot",
+      "name": "Automation Worker",
+      "type": "Python / systemd",
+      "process": "worker.py",
+      "service_name": "automation-worker",
+      "port": null,
+      "url": null
+    },
+    {
+      "id": "stream_relay",
+      "name": "WebSocket Relay",
+      "type": "Node.js / Relay",
+      "process": "relay",
+      "service_name": "stream-relay",
+      "port": 8791,
+      "url": null
+    }
+  ]
+}

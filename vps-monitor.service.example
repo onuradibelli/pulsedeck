@@ -1,0 +1,14 @@
+[Unit]
+Description=VPS Real-time Modern Dashboard Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/vps-monitor
+ExecStart=/usr/bin/python3 /opt/vps-monitor/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

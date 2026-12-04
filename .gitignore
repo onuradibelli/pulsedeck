@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+auth.json
+telegram_config.json
+backup_status.json
+geoip_cache.json
+config.json
+.last_boot_reported
+.env
+*.log
